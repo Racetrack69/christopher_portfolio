@@ -47,7 +47,7 @@ bilder:
     format: 6x45
     w: 1200
     h: 960
-    ort: ""
+    ort: "Combe Laval"
     jahr: "2026"
     kamera: "Mamiya M645 1000S"
     film: "Kodak Tri-X 400"
@@ -65,7 +65,7 @@ bilder:
     format: kb
     w: 800
     h: 1000
-    ort: ""
+    ort: "Niolon"
     jahr: "2026"
     kamera: "Minolta XD-7"
     film: "Ilford HP5 Plus"
